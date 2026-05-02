@@ -1,0 +1,9 @@
+# GitHub Pages config
+# This file enables GitHub Pages to serve your site at sroe.github.io
+
+title: Shawn Roe
+description: Content designer and editorial strategist specializing in fintech and prediction markets.
+url: "https://sroe.github.io"
+
+# No Jekyll processing needed for plain HTML
+# This file just satisfies GitHub Pages expectations
